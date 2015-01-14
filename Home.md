@@ -1,5 +1,3 @@
-HOME
-===
 ###ONetSwitch
 An ONetSwitch is hardware platform for network prototyping as well as deploying. It features 'All-Programmable', suiting kinds of users in different design roles or levels.  
 The platform adopts Xilinx Zynq SoC as its main silicon, assembling all or part of following peripherals, supporting varied kinds of network applications.  
