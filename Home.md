@@ -15,11 +15,11 @@ _Brief introduction to MeshSr ONetSwitch series' features, block diagrams, and b
   * [ONetSwitch20](#)  
   * [ONetSwitch30](#)  
   * [ONetSwitch45](#)  
-* __[Development-Guide](#)__  
+* __[Development Guide](#)__  
 _Workflows on Zynq SoC, related embedded software and high-level applications._  
-* __[Getting-Started-Guide](#)__  
+* __[Getting-Started](#)__  
 _Projects simply utilizing individual design block, for quick hardware test, to make you getting started._
-* __[Reference-Design](#)__  
-_Projects implementing kinds of network applications for your reference._  
+* __[Reference Design](#)__  
+_Projects implementing kinds of network applications, as references, to help your own customization._  
 * __[Miscellaneous](#)__  
 _References (data sheet, user guide, etc.)_  
