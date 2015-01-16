@@ -13,8 +13,8 @@ _Brief introduction to MeshSr ONetSwitch series' features, block diagrams, and b
   * [ONetSwitch20](#)  
   * [ONetSwitch30](#)  
   * [ONetSwitch45](#)  
-* __[Development Guide](#)__  
-_Workflows on Zynq SoC, related embedded software and high-level applications._  
+* __[Workflow](#)__  
+_Design flows on Zynq SoC, related embedded software and high-level applications._  
 * __[Getting-Started](#)__  
 _Projects simply utilizing individual design block, for quick hardware test, to make you getting started._
 * __[Reference Design](#)__  
