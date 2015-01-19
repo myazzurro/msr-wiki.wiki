@@ -90,11 +90,11 @@ _more information's coming soon.._
 ###Integrate and Test
 #####Prepare the Boot Image
 The boot image, boot.bin, is created in Xilinx SDK, by assembling the FSBL, the FPGA image, and the SSBL in sequence.  
-1. Select 'Xilinx Tools' from the SDK menu
-2. Choose 'Create Zynq Boot Image', a pop-up appears
-3. Add _fsbl.elf_, _system.bit_, _u-boot.elf_ sequentially
-4. Click 'Create Image' and wait for the generation
-5. Rename the output binary to _boot.bin_
+1. Select 'Xilinx Tools' from the SDK menu  
+2. Choose 'Create Zynq Boot Image', a pop-up appears  
+3. Add _fsbl.elf_, _system.bit_, _u-boot.elf_ sequentially  
+4. Click 'Create Image' and wait for the generation  
+5. Rename the output binary to _boot.bin_  
 
 #####Use the Test Sequence
 Project-specific test sequence is provided as a demo. It mainly shows the usage of the board and the features of the application.  
