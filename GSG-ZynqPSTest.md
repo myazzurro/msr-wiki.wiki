@@ -1,6 +1,8 @@
 ###Intro  
 This project set implements a minimum Zynq PS block with basic board settings, using templates provided by the SDK to test all peripherals and the DDR3 memory on the CPU side.  
 
+_Demo runs in **Linux** or **SDK GDB**._  
+
 ###Project List  
 | Board | Project |
 | ----- | ------- |
@@ -31,7 +33,7 @@ Notice that images for GSG projects are using FAT boot ONLY.
 | u-boot (EXT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
 | rootfs (EXT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
 
-###Design Target  
+###Target  
 1. Setup a minimum embedded system with Linux.
 2. Finish the peripheral test and memory test using SDK templates.
 3. Generate the FSBL, with optional configuration for the on-board clock generator.

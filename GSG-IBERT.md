@@ -1,6 +1,8 @@
 ###Intro  
 This project set intends to show the availability of certain transceivers on the boards, using Xilinx IBERT tools.
 
+_Demo runs in **Vivado hardware manager**._  
+
 ###Project List  
 | Board | Project |
 | ----- | ------- |
@@ -17,7 +19,7 @@ Notice that in IBERT project, we use boot.bin for board clock setup while the FP
 | boot.bin     |`N/A` |[`Download`](#) |`N/A` |
 | system.bit   |`N/A` |[`Download`](#) |[`Download`](#) |
 
-###Design Target  
+###Target  
 1. Verify the quality of the signal from/to each transceiver by sending PRBS.  
 2. Check the PLL status and link status for transceivers.
 3. Check the eye-diagrams.
