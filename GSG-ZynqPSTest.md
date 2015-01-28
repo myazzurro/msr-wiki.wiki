@@ -8,8 +8,8 @@ This project set implements a minimum Zynq PS block with basic board settings, u
 |ONetSwitch30|[ons30-gsg-1-procsys](https://github.com/MeshSr/onetswitch30/tree/master/ons30-gsg-1-procsys)|
 |ONetSwitch45|[ons45-gsg-1-procsys](https://github.com/MeshSr/onetswitch45/tree/master/ons45-gsg-1-procsys)|
 
-###Ready-to-Download  
-Notice that all the pre-built images for GSG projects are using FAT boot ONLY.  
+###Pre-Built Images  
+Notice that images for GSG projects are using FAT boot ONLY.  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
