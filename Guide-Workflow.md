@@ -48,7 +48,7 @@ In this example, some runtime libs are required so the sw-lib is copied as well.
 
 | File | Repo | Link |
 | ---- | ---- | ---- |
-| rootfs | common-bin | [rootfs/EXT.tar.gz](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |
+| rootfs (EXT) | common-bin | [rootfs/EXT.tar.gz](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |
 | sw-lib | common-bin | [lib/*](https://github.com/MeshSr/common-bin/tree/master/lib)|
 | sw-app | common-bin | [ofs-sw/*](https://github.com/MeshSr/common-bin/tree/master/ofs-sw) |
 
@@ -61,7 +61,7 @@ The FPGA image should be used in the boot.bin regeneration.
 | fsbl | common-bin | [fsbl/fsbl-ons30.elf](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons30.elf) |
 | u-boot (FAT) | common-bin | [u-boot/u-boot-ons30-ram.elf](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ram.elf) |
 | u-boot (EXT) | common-bin | [u-boot/u-boot-ons30-ext.elf](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ext.elf) |
-| uramdisk | common-bin | [rootfs/uramdisk.image.gz](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |  
+| rootfs (FAT) | common-bin | [rootfs/uramdisk.image.gz](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |  
 
 ###Build the System
 #####Zynq Hardware Design
