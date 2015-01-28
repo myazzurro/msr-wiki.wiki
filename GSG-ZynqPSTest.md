@@ -68,68 +68,74 @@ List of the targets in SDK MemoryTest.
 3. Add and then build the PeripheralTest and MemoryTest using templates in SDK.  
 
 ###Demo  
-1. Prepare the images in SD/TF card, or download the pre-built ones.
-2. (For ONS30/45) Check the message "AD9516 configuration done.." or a similar one displayed during the bootloader stage. This means the on-board clock generator is correctly configured.  
-3. Enable the PS Ethernet.  
-  * Check the log during the startup process or 'dmesg'.  
-    ```
-    *** example ***
-    libphy: XEMACPS mii bus: probed
-    xemacps e000b000.ps7-ethernet: pdev->id -1, baseaddr 0xe000b000, irq 54
-    ```
-  * Configure the Ethernet port up and check the status.  
-    ```
-    *** example ***
-    zynq> ifconfig eth0 up
-    zynq> xemacps e000b000.ps7-ethernet: Set clk to 124999998 Hz
-    xemacps e000b000.ps7-ethernet: link up (1000/FULL)
-    ```
-  * Ping other hosts or more.
-4. Run the peripheral and memory test in the SDK GDB.
-  * Peripheral test.  
-    ```
-    *** example ***
-    ---Entering main---
-    Running ScuGicSelfTestExample() for ps7_scugic_0...
-    ScuGicSelfTestExample PASSED
-    ScuGic Interrupt Setup PASSED
-    Running XDmaPs_Example_W_Intr() for ps7_dma_s...
-    Test round 0
-    XDmaPs_Example_W_Intr PASSED
-    Running Interrupt Test  for ps7_ethernet_0...
-    EmacPsDmaIntrExample PASSED
-    Running QspiSelfTestExample() for ps7_qspi_0...
-    QspiPsSelfTestExample PASSED
-    Running DcfgSelfTestExample() for ps7_dev_cfg_0...
-    DcfgSelfTestExample PASSED
-    Running ScuTimerPolledExample() for ps7_scutimer_0...
-    ScuTimerPolledExample PASSED
-    Running Interrupt Test  for ps7_scutimer_0...
-    ScuTimerIntrExample PASSED
-    Running Interrupt Test  for ps7_scuwdt_0...
-    ScuWdtIntrExample PASSED
-    Running WdtPsSelfTestExample() for ps7_wdt_0...
-    WdtPsSelfTestExample PASSED
-    ---Exiting main---
-    ```
-  * Memory test.  
-    ```
-    *** example ***
-    --Starting Memory Test Application--
-    NOTE: This application runs with D-Cache disabled.As a result, cacheline requests will not be generated
-    Testing memory region: ps7_ddr_0
-    Memory Controller: ps7_ddr
-    Base Address: 0x00100000
-    Size: 0x3ff00000 bytes
-    32-bit test: PASSED!
-    16-bit test: PASSED!
-    8-bit test: PASSED!
-    Testing memory region: ps7_ram_1
-    Memory Controller: ps7_ram
-    Base Address: 0xffff0000
-    Size: 0x0000fe00 bytes
-    32-bit test: PASSED!
-    16-bit test: PASSED!
-    8-bit test: PASSED!
-    --Memory Test Application Complete—
-    ```  
+* Prepare the images in SD/TF card, or download the pre-built ones.
+* (For ONS30/45) Check the message "AD9516 configuration done.." or a similar one displayed during the bootloader stage. This means the on-board clock generator is correctly configured.  
+* Check the log for the PS Ethernet during the startup process or 'dmesg'.  
+
+```  
+*** example ***
+
+libphy: XEMACPS mii bus: probed
+xemacps e000b000.ps7-ethernet: pdev->id -1, baseaddr 0xe000b000, irq 54
+```  
+
+* Configure the Ethernet port up and check the status. Try to ping or do other operation on it.  
+
+```
+*** example ***
+
+zynq> ifconfig eth0 up
+zynq> xemacps e000b000.ps7-ethernet: Set clk to 124999998 Hz
+xemacps e000b000.ps7-ethernet: link up (1000/FULL)
+```  
+
+* Run the peripheral and memory test in the SDK GDB.  
+
+```  
+*** example [Peripheral test]***
+
+---Entering main---
+Running ScuGicSelfTestExample() for ps7_scugic_0...
+ScuGicSelfTestExample PASSED
+ScuGic Interrupt Setup PASSED
+Running XDmaPs_Example_W_Intr() for ps7_dma_s...
+Test round 0
+XDmaPs_Example_W_Intr PASSED
+Running Interrupt Test  for ps7_ethernet_0...
+EmacPsDmaIntrExample PASSED
+Running QspiSelfTestExample() for ps7_qspi_0...
+QspiPsSelfTestExample PASSED
+Running DcfgSelfTestExample() for ps7_dev_cfg_0...
+DcfgSelfTestExample PASSED
+Running ScuTimerPolledExample() for ps7_scutimer_0...
+ScuTimerPolledExample PASSED
+Running Interrupt Test  for ps7_scutimer_0...
+ScuTimerIntrExample PASSED
+Running Interrupt Test  for ps7_scuwdt_0...
+ScuWdtIntrExample PASSED
+Running WdtPsSelfTestExample() for ps7_wdt_0...
+WdtPsSelfTestExample PASSED
+---Exiting main---
+```  
+
+```  
+*** example [Memory test]***
+
+--Starting Memory Test Application--
+NOTE: This application runs with D-Cache disabled.As a result, cacheline requests will not be generated
+Testing memory region: ps7_ddr_0
+Memory Controller: ps7_ddr
+Base Address: 0x00100000
+Size: 0x3ff00000 bytes
+32-bit test: PASSED!
+16-bit test: PASSED!
+8-bit test: PASSED!
+Testing memory region: ps7_ram_1
+Memory Controller: ps7_ram
+Base Address: 0xffff0000
+Size: 0x0000fe00 bytes
+32-bit test: PASSED!
+16-bit test: PASSED!
+8-bit test: PASSED!
+--Memory Test Application Complete—
+```  
