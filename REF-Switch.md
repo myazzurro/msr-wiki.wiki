@@ -6,7 +6,7 @@ _Demo runs at **u-boot** level._
 
 ###Features  
 | Feature | Description |
-| -       | -           |
+| ------- | ----------- |
 | Network STD.    | IEEE 802.3, IEEE 802.3u, IEEE 802.3ab |
 | Physical Layer  | 1. 1000/100/10Mbps Copper RJ45|
 |                 | 2. support Auto MDIX, support Auto Neg. |
