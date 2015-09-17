@@ -75,16 +75,16 @@ Notice also the driver and devicetree adaptation for 1-to-4 MDIO management and 
 For Zynq PS address map, please refer to Appx. B of [Xilinx UG585](#).  
 For MAC and DMA register offset and description, please refer to [Xilinx PG138](#) and [Xilinx PG021](#).
 
-| ONS20/30/45 |    | BaseAddr | Notes |
-| ----------- | -- | -------- | ----- |
-| axi_dma0      |      | 0x40400000 | |
-| axi_dma1      |      | 0x40410000 | |
-| axi_dma2      |      | 0x40420000 | |
-| axi_dma3      |      | 0x40430000 | |
-| axi_ethernet0 | eth1 | 0x43c00000 | MDIO bus master |
-| axi_ethernet1 | eth2 | 0x43c40000 | |
-| axi_ethernet2 | eth3 | 0x43c80000 | |
-| axi_ethernet3 | eth4 | 0x43cc0000 | |
+| ONS20/30/45   | BaseAddr   | Notes |
+| -----------   | --------   | ----- |
+| axi_dma0      | 0x40400000 | |
+| axi_dma1      | 0x40410000 | |
+| axi_dma2      | 0x40420000 | |
+| axi_dma3      | 0x40430000 | |
+| axi_ethernet0 | 0x43c00000 | eth1, MDIO master |
+| axi_ethernet1 | 0x43c40000 | eth2 |
+| axi_ethernet2 | 0x43c80000 | eth3 |
+| axi_ethernet3 | 0x43cc0000 | eth4 |
 
 ###Demo  
 * Prepare the images in SD/TF card, or download the pre-built ones.
