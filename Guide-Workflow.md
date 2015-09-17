@@ -1,7 +1,7 @@
 ###Overview  
 A bottom-up approach is recommended when developing on the Xilinx Zynq SoC-based  ONetSwitch. The figure shows a typical hierarchy of the system.
 
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/img-wiki-spacer.png)
+![](https://github.com/MeshSr/wiki/blob/master/images/img-wiki-spacer.png)
 
 For any layer or component in this hierarchy, you can either download the pre-built images for quick use, or modify then generate it by yourself in the way described below.  
 
@@ -48,7 +48,7 @@ In this example, some runtime libs are required so the sw-lib is copied as well.
 
 | File | Repo | Link |
 | ---- | ---- | ---- |
-| rootfs (EXT) | common-bin | [rootfs/EXT.tar.gz](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |
+| rootfs (EXT) | common-bin | [rootfs/rootfs_ext4.tar.gz](https://github.com/MeshSr/common-bin/blob/master/rootfs/rootfs_ext4.tar.gz) |
 | sw-lib | common-bin | [lib/*](https://github.com/MeshSr/common-bin/tree/master/lib)|
 | sw-app | common-bin | [ofs-sw/*](https://github.com/MeshSr/common-bin/tree/master/ofs-sw) |
 
@@ -72,7 +72,7 @@ The Zynq hardware design generates the system.bit, defining the ARM CPU settings
 * Generate the bitstream
 * Export the hardware design to SDK
 
-The entire process is implemented in Xilinx Vivado tool. See more information in our [Hardware Design Guide](#).  
+The entire process is implemented in Xilinx Vivado tool. See more information in our [Hardware Design Guide](https://github.com/MeshSr/wiki/wiki/Guide-Hardware-Design).  
 
 #####Zynq Software Design
 The Zynq software design introduces several steps to build up an entire embedded system, from boot loader to Linux kernel, including
@@ -82,7 +82,7 @@ The Zynq software design introduces several steps to build up an entire embedded
 * Device tree
 * Linux kernel  
 
-The process needs Xilinx SDK, and working environment in Linux with cross compiler installed. See more information in our [Software Design Guide](#).  
+The process needs Xilinx SDK, and working environment in Linux with cross compiler installed. See more information in our [Software Design Guide](https://github.com/MeshSr/wiki/wiki/Guide-Software-Design).  
 
 #####Application Design
 _more information's coming soon.._  

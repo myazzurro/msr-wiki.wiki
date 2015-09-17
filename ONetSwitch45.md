@@ -1,6 +1,6 @@
 ###Overview  
 ONetSwitch45 is an All Programmable open networking innovation platform.  
-ONetSwitch45 is based on the Xilinx ZynqTM-7000 SoC, adopts the Gigabit ports and the 10G ports, and can extend wireless or storage. Both its software and hardware can realize custom programming. Its reference designs are abundant and flexible, can be used to various researches on the evolution of network prototypes, and the development of customized network products. Especially, the features of the miniaturization and low power are adapted to the multi-node network tests and deployments.  
+ONetSwitch45 is based on the Xilinx Zynq-7000 SoC, adopts the Gigabit ports and the 10G ports, and can extend wireless or storage. Both its software and hardware can realize custom programming. Its reference designs are abundant and flexible, can be used to various researches on the evolution of network prototypes, and the development of customized network products. Especially, the features of the miniaturization and low power are adapted to the multi-node network tests and deployments.  
 
 ###Features  
 * General
@@ -36,4 +36,4 @@ ONetSwitch45 is based on the Xilinx ZynqTM-7000 SoC, adopts the Gigabit ports an
 ![](https://github.com/MeshSr/wiki/blob/master/images/ons45-hw-layout-2.png)  
 
 ###Specification
-For details of the board hardware, please download the [ONetSwitch45 Hardware User Guide](#).
+For details of the board hardware, please download the [ONetSwitch45 Hardware User Guide](https://github.com/MeshSr/wiki/blob/master/doc/msr-ons45-hwug.pdf).

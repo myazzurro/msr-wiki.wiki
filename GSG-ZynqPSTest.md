@@ -1,7 +1,8 @@
 ###Intro  
 This project set implements a minimum Zynq PS block with basic board settings, using templates provided by the SDK to test all peripherals and the DDR3 memory on the CPU side.  
+Get the Zynq Processing System, particularly the PS Ethernet, verified.  
 
-_Demo runs in **Linux** or **SDK GDB**._  
+_Demo runs at **Linux** level, and **Xilinx SDK GDB** is used._  
 
 ###Project List  
 | Board | Project |
@@ -11,15 +12,14 @@ _Demo runs in **Linux** or **SDK GDB**._
 |ONetSwitch45|[ons45-gsg-1-procsys](https://github.com/MeshSr/onetswitch45/tree/master/ons45-gsg-1-procsys)|
 
 ###Pre-Built Images  
-Notice that images for GSG projects are using FAT boot ONLY.  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
 | ----         |:------------:|:------------:|:------------:|
-| boot.bin     |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| devicetree   |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| kernel       |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| rootfs (FAT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
+| boot.bin     |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-gsg-1-procsys/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-1-procsys/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-1-procsys/ready-to-download/boot.bin) |
+| devicetree   |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-gsg-1-procsys/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-1-procsys/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-1-procsys/ready-to-download/devicetree.dtb) |
+| kernel       |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |
+| rootfs (EXT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/rootfs_ext4.tar.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/rootfs_ext4.tar.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/rootfs_ext4.tar.gz) |
 | sw-lib       | `N/A` | `N/A` | `N/A` |
 | sw-app       | `N/A` | `N/A` | `N/A` |
 
@@ -27,17 +27,17 @@ Notice that images for GSG projects are using FAT boot ONLY.
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
 | ----         |:------------:|:------------:|:------------:|
-| system.bit   |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| fsbl         |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| u-boot (FAT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| u-boot (EXT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| rootfs (EXT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
+| system.bit   |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-gsg-1-procsys/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-1-procsys/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-1-procsys/ready-to-download/res/onetswitch_top.bit) |
+| fsbl         |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons20.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons30.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons45.elf) |
+| u-boot (FAT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons20-ram.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ram.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons45-ram.elf) |
+| u-boot (EXT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons20-ext.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ext.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons45-ext.elf) |
+| rootfs (FAT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |
 
 ###Target  
 1. Setup a minimum embedded system with Linux.
 2. Finish the peripheral test and memory test using SDK templates.
 3. Generate the FSBL, with optional configuration for the on-board clock generator.
-4. Verify the PS Ethernet.
+4. Verify the Zynq Processing System, particularly the PS Ethernet.
 
 List of the targets in SDK PeripheralTest.  
 
@@ -60,14 +60,11 @@ List of the targets in SDK MemoryTest.
 | PS DDR3 | DDR Wr/Rd in 32- 16- and 8-bit |
 | PS RAM  | RAM Wr/Rd in 32- 16- and 8-bit |
 
-###Block Diagram  
-
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/img-wiki-spacer.png)  
-
 ###Design Outline  
-1. Create a minimum ZYNQ7 Processing System IP in Vivado block design, generate the wrapper and implement the design, get the final bitfile.  
-2. Export the hardware design for SDK, create a new FSBL project using the template, add the configuration for the clock generator according to the [guide](#), build the FSBL for the .elf file.
-3. Add and then build the PeripheralTest and MemoryTest using templates in SDK.  
+1. `VVD` Create a _Processing System 7_ with [board specific configuration](#), add _Processor System Reset Module_ for resetting logics.
+2. `VVD` Generate the wrapper, implement the design for the FPGA bitfile, then export the design to SDK.  
+2. `SDK` Create project using the FSBL template, add the configuration for the clock generator according to the [guide](#), build the FSBL for the .elf file.
+3. `SDK` Create projects using the PeripheralTest and MemoryTest templates.  
 
 ###Demo  
 * Prepare the images in SD/TF card, or download the pre-built ones.

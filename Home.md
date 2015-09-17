@@ -10,14 +10,14 @@ The SoC based platform, by nature, and enhanced by the FPGA logic, can be easily
 ###Guides
 * __Product Brief__  
 _Brief introduction to MeshSr ONetSwitch series' features, block diagrams, and board settings._  
-  * [ONetSwitch20](#)  
-  * [ONetSwitch30](#)  
-  * [ONetSwitch45](#)  
-* __[Workflow](#)__  
+  * [ONetSwitch20](https://github.com/MeshSr/wiki/wiki/ONetSwitch20)  
+  * [ONetSwitch30](https://github.com/MeshSr/wiki/wiki/ONetSwitch30)  
+  * [ONetSwitch45](https://github.com/MeshSr/wiki/wiki/ONetSwitch45)  
+* __[Workflow](https://github.com/MeshSr/wiki/wiki/Guide-Workflow)__  
 _Design flows on Zynq SoC, related embedded software and high-level applications._  
-* __[Getting-Started](#)__  
+* __[Getting-Started](https://github.com/MeshSr/wiki/wiki/Guide-Getting-Started)__  
 _Projects simply utilizing individual design block, for quick hardware test, to make you getting started._
-* __[Reference Design](#)__  
+* __[Reference Design](https://github.com/MeshSr/wiki/wiki/Guide-Reference-Design)__  
 _Projects implementing kinds of network applications, as references, to help your own customization._  
-* __[Miscellaneous](#)__  
+* __[Miscellaneous](https://github.com/MeshSr/wiki/wiki/Misc)__  
 _References (data sheet, user guide, etc.)_  

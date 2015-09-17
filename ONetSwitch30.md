@@ -1,6 +1,6 @@
 ###Overview
 ONetSwitch30 is an All Programmable open networking innovation platform.  
-ONetSwitch30 is based on the Xilinx ZynqTM-7000 SoC, and mainly adopts the Gigabit ports. It can achieve a comprehensive experiment platform integrating calculations, storage, networks and interconnection by extension. Both its software and hardware can realize custom programming. Its reference designs are abundant and flexible, can be used to various researches on the evolution of network prototypes, and the development of customized network products. Especially, the features of the miniaturization and low power are adapted to the multi-node network tests and deployments.  
+ONetSwitch30 is based on the Xilinx Zynq-7000 SoC, and mainly adopts the Gigabit ports. It can achieve a comprehensive experiment platform integrating calculations, storage, networks and interconnection by extension. Both its software and hardware can realize custom programming. Its reference designs are abundant and flexible, can be used to various researches on the evolution of network prototypes, and the development of customized network products. Especially, the features of the miniaturization and low power are adapted to the multi-node network tests and deployments.  
 
 ###Features  
 * General
@@ -36,4 +36,4 @@ ONetSwitch30 is based on the Xilinx ZynqTM-7000 SoC, and mainly adopts the Gigab
 ![](https://github.com/MeshSr/wiki/blob/master/images/ons30-hw-layout-2.png)  
 
 ###Specification
-For details of the board hardware, please download the [ONetSwitch30 Hardware User Guide](#).
+For details of the board hardware, please download the [ONetSwitch30 Hardware User Guide](https://github.com/MeshSr/wiki/blob/master/doc/msr-ons30-hwug.pdf).
