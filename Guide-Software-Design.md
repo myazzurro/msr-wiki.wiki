@@ -1,7 +1,8 @@
 ###Build FSBL  
 An FSBL can be generated within the template in SDK, based on the exported hardware description from Vivado system design.  
-We have done some patches to the template (for ONS30), and added functions to program the clock generator during the boot stage (for ONS30 and ONS45). So it is recommended to make use of the pre-built FSBLs directly instead of regenerating, unless the following PS clock settings doesn't meet your design.   Below is a typical settings for PS Clocks configured during FSBL stage.  
+We have done some patches to the template (for ONS30), and added functions to program the clock generator during the boot stage (for ONS30 and ONS45). So it is recommended to make use of the pre-built FSBLs directly instead of regenerating, unless the following PS clock settings doesn't meet your design. Below is a typical settings for PS Clocks configured during FSBL stage.  
 Find the pre-built FSBL images for different boards [here](https://github.com/MeshSr/common-bin/tree/master/fsbl/).   
+Find the details of FSBL changes comparing to the official version [here](https://github.com/MeshSr/wiki/wiki/Topic-Bootloader).  
 
 | PS Clock | Frequency |
 | -------- | --------- |
@@ -13,7 +14,7 @@ Find the pre-built FSBL images for different boards [here](https://github.com/Me
 
 ###Build SSBL (u-boot)  
 **This step must be done in a Linux environment.**  
-[Download](https://github.com/MeshSr/u-boot-meshsr) our official u-boot repo, and refer to the Xilinx Wiki [Build U-Boot](http://www.wiki.xilinx.com/Build+U-Boot) for u-boot generation.  
+[Download](https://github.com/MeshSr/u-boot-meshsr) our official u-boot repo, and refer to the Xilinx Wiki [Build U-Boot](http://www.wiki.xilinx.com/Build+U-Boot) for u-boot image generation.  
 To build u-boot for ONetSwitch execute
 
 ```bash
@@ -34,7 +35,8 @@ cp -rp ./tools/﻿mkimage <somewhere-in-$PATH>
 mv u-boot u-boot-<any suffix>.elf
 ```
 
-The official u-boot for ONetSwitch is derived from [Xilinx u-boot](https://github.com/Xilinx/u-boot-xlnx). For details please refer to the [u-boot](https://github.com/MeshSr/wiki/wiki/UBoot) wiki.
+The official u-boot for ONetSwitch is derived from [Xilinx u-boot](https://github.com/Xilinx/u-boot-xlnx).   
+Find the details of u-boot changes comparing to the official version [here](https://github.com/MeshSr/wiki/wiki/Topic-Bootloader).  
 
 Find the pre-built u-boot images for different boards and types of rootfs [here](https://github.com/MeshSr/common-bin/tree/master/u-boot/).  
 Notice that we prefer _u-boot-ons*-ext.elf_ in our reference designs.  
@@ -58,7 +60,7 @@ The modification on the devicetree is closely related to the board hardware and 
 
 ###Build Linux Kernel  
 **This step must be done in a Linux environment.**  
-[Download](https://github.com/MeshSr/linux-meshsr) our official Linux repo, and refer to the Xilinx Wiki [Build Kernel](http://www.wiki.xilinx.com/Build+Kernel) for kernel generation.  
+[Download](https://github.com/MeshSr/linux-meshsr) our official Linux repo, and refer to the Xilinx Wiki [Build Kernel](http://www.wiki.xilinx.com/Build+Kernel) for kernel image generation.  
 To build kernel for ONetSwitch execute
 
 ```bash
@@ -70,25 +72,6 @@ make uImage UIMAGE_LOADADDR=0x8000 ARCH=arm CROSS_COMPILE=arm-xilinx-linux-gnuea
 ```
 
 The official Linux kernel for ONetSwitch is derived from [Xilinx Linux](https://github.com/Xilinx/linux-xlnx).  
+Find the details of kernel changes comparing to the official version [here](https://github.com/MeshSr/wiki/wiki/Topic-Linux).  
 
-###Vivado2013.4
-
-Main changes made based on the FSBL template in Vivado2013.4, by Sep 2015.
-
-| Board    | Changes   |
-| -------- | --------- |
-| ONS20    | No Change |
-| ONS30    | 1. Modified diskio.c from xilffs to support TF card. |
-|          | 2. Added AD9516-3 configuration method to ps7_init. |
-| ONS45    | 1. Added AD9516-3 configuration method to ps7_init. |
-
-Main changes made based on the u-boot tagged 'xilinx-v2013.4' for Vivado2013.4, by Sep 2015.  
-* Added configuration files to support all MeshSr's ONetSwitch.  
-* Modified the mode for SPI flash from SPI_MODE_3 to SPI_MODE_1.  
-* Modified some u-boot config parameters in zynq_common.h.  
-
-Main changes made based on the linux tagged 'xilinx-v2013.4' for Vivado2013.4, by Sep 2015.  
-* Added configuration file *meshsr_ons_defconfig*.  
-* Modified the driver for mmc sdhci.c to support TF card.  
-* Modified the driver for net/phy to support Marvell 88e1111 and Vitesse VSC8574.  
-* Modified the driver for net/ethernet to support the MDIO management and 1 DMA to n MAC connection on ONetSwitch.  
+Find the pre-built kernel image [here](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage).  

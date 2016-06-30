@@ -4,7 +4,7 @@ The product information shows [here](http://www.analog.com/en/products/clock-and
 An [evaluation software](http://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD9516-3.html) can be used for the register configuration via GUI.  
 
 ###Configuration
-* ONetSwitch30  
+* ONetSwitch30 cfg.  
 ![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons30-ad9516-cfg.png)  
-* ONetSwitch45  
+* ONetSwitch45 cfg.  
 ![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons45-ad9516-cfg.png)  

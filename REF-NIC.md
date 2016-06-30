@@ -73,7 +73,7 @@ Notice also the driver and devicetree adaptation for 1-to-4 MDIO management and 
 
 ###Address Map  
 For Zynq PS address map, please refer to Appx. B of [Xilinx UG585](#).  
-For MAC and DMA register offset and description, please refer to [Xilinx PG138](#) and [Xilinx PG021](#).
+For MAC and DMA register offset and description, please refer to [Xilinx PG138](#) and [Xilinx PG021](#).  
 
 | ONS20/30/45   | BaseAddr   | Notes |
 | -----------   | --------   | ----- |
